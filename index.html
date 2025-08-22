@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>توزيع الموظفين - El_joker</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div id="splash">
+    <h1 class="splash-text">El_joker</h1>
+  </div>
+
+  <div id="main" style="display: none;">
+    <div class="main-buttons">
+      <button id="toggle">OFF</button>
+      <button id="manage-employees">اختيار الموظفين</button>
+    </div>
+  </div>
+
+  <div id="schedule" style="display: none;">
+    <h2>جدول توزيع الموظفين الأسبوعي</h2>
+    <div id="week-tables"></div>
+    <button id="backButton" class="back-button">العودة للصفحة الرئيسية</button>
+  </div>
+
+  <!-- نافذة إدارة الموظفين -->
+  <div id="employee-modal" class="modal">
+    <div class="modal-content">
+      <span class="close" id="close-modal">&times;</span>
+      <h3>إدارة الموظفين</h3>
+      <form id="employee-form"></form>
+      <button id="save-employees" class="save-btn" type="button">حفظ التعديلات</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
